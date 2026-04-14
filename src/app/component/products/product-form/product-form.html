@@ -1,0 +1,63 @@
+<div class="product-form-container">
+    <form style="width: 920px; padding: 20px;" [formGroup]="productForm">
+        @if(product){
+        <h1 style="margin-bottom:16px;">Update Product</h1>
+        }@else {
+        <h1 style="margin-bottom:16px;">Add Product</h1>
+        }
+        <div class="form-group" style="margin-top: 7px;" class="product-content-containor">
+            <div class="form-field">
+                <mat-label>Product Name :</mat-label>
+                <mat-form-field>
+                    <input type="text" id="Product-name"  matInput formControlName="name" name="Product-name">
+                </mat-form-field>
+            </div>
+            <div class="form-field">
+                <mat-label>Product Detail :</mat-label>
+                <mat-form-field>
+                    <input type="text" id="Product-Detail"  matInput formControlName="details" name="Product-Detail">
+                </mat-form-field>
+            </div>
+            <div class="form-field">
+                <mat-label>Brand Name :</mat-label>
+                <mat-form-field>
+                    <mat-select type="text" matInput formControlName="brandId">
+                        @for (brand of brands; track brand.id) {
+                        <mat-option [value]="brand.id">{{ brand.name }}</mat-option>
+                        }
+                    </mat-select>
+                </mat-form-field>
+            </div>
+            <div class="form-field">
+                <mat-label>Purchase Price :</mat-label>
+                <mat-form-field>
+                    <input type="number" id="name" name="Purchase-price"  matInput formControlName="purchasePrice" name="Purchase-price">
+                </mat-form-field>
+            </div>
+            <div class="form-field">
+                <mat-label>Sale Price :</mat-label>
+                <mat-form-field>
+                    <input type="number" id="Sale-price"  matInput formControlName="salePrice" name="Sale-price">
+                </mat-form-field>
+            </div>
+            <div class="form-field">
+                <mat-label>Available Quantity :</mat-label>
+                <mat-form-field>
+                    <input type="number" id="Available"  matInput formControlName="availableQuantity" name="Available">
+                </mat-form-field>
+            </div>
+
+        </div>
+        <div class="Add-btn-box">
+            @if(product){
+            <button mat-raised-button color="primary"
+                style="border-radius: 10px;background-color: rgb(17, 18, 102);color: white;"
+                (click)="updateProduct()">Update</button>
+            }@else {
+                <button mat-raised-button color="primary"
+                style="border-radius: 10px;background-color: rgb(17, 18, 102);color: white;"
+                (click)="addProduct()">Add</button>
+            }
+        </div>
+    </form>
+</div>

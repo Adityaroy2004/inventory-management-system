@@ -1,0 +1,38 @@
+.order-form-containor {
+    width: 1040px;
+    margin-left: 15px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    width: 100%;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+    background-color: white;
+    padding: 2rem;
+    padding: 32px;
+    padding-top: 8px;
+}
+
+.add-And-update-header {
+    font-size: 24px;
+    line-height: 32px;
+    padding: 30px;
+}
+
+.content-containor {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.content-box {
+    width: 100%;
+}
+
+.Order-btn-containor {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

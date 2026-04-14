@@ -1,0 +1,58 @@
+<div class="order-form-containor">
+    <form [formGroup]="orderForm">
+        <h1 class="add-And-update-header">{{ isEditMode ? 'Update Order' : 'Add Order' }}</h1>
+
+        <div class="content-containor">
+            <div class="content-box">
+                <mat-label>Order Number</mat-label>
+                <mat-form-field style="width: 100%;" appearance="outline">
+                    <input matInput type="text" formControlName="orderNo" id="orderNo" name="orderNo">
+                </mat-form-field>
+            </div>
+
+            <div class="content-box">
+                <mat-label>Product</mat-label>
+                <mat-form-field style="width: 100%;" appearance="outline">
+                    <mat-label>Select Product</mat-label>
+                    <mat-select formControlName="productId" (valueChange)="productSelected($event)">
+                        <mat-option *ngFor="let product of products" [value]="product.id">
+                            {{ product.name }}(available quantity: {{ product.availableQuantity }})
+                        </mat-option>
+                    </mat-select>
+                </mat-form-field>
+            </div>
+
+            <div class="content-box" style="width: 33%; padding-right:2px;">
+                <mat-label>Quantity</mat-label>
+                <mat-form-field style="width: 100%;" appearance="outline">
+                    <input matInput type="text" formControlName="quantity" id="quantity" name="quantity">
+                </mat-form-field>
+            </div>
+
+            <div class="content-box" style="width: 33%; padding-right:2px;">
+                <mat-label>Sale Price</mat-label>
+                <mat-form-field style="width: 100%;" appearance="outline">
+                    <input matInput type="text" formControlName="salePrice" id="salePrice" name="salePrice">
+                </mat-form-field>
+            </div>
+            <div class="content-box" style="width: 33%; padding-right:2px;">
+                <mat-label>Discount</mat-label>
+                <mat-form-field style="width: 100%;" appearance="outline">
+                    <input matInput type="text" formControlName="discount" id="discount" name="discount">
+                </mat-form-field>
+            </div>
+
+            <div class="content-box">
+                <mat-label>Total Amount</mat-label>
+                <mat-form-field style="width: 100%;" appearance="outline">
+                    <input matInput type="text" formControlName="totalAmount" id="totalAmount" name="totalAmount">
+                </mat-form-field>
+            </div>
+            <div class="Order-btn-containor">
+                <button mat-raised-button style="background-color: rgb(2, 2, 85); border-radius: 8px; color: white;"
+                    (click)="isEditMode ? updateOrder() : addOrder()">
+                    {{ isEditMode ? 'Update' : 'Add' }}</button>
+            </div>
+        </div>
+    </form>
+</div>

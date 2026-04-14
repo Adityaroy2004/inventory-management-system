@@ -1,0 +1,11 @@
+.home-containor{
+    display: flex;
+    gap: 30px;
+    /* border: 2px solid blue; */
+}
+
+.home-box mat-card {
+  border-radius: 2 !important;
+  width: 350px;
+  font-size: 22px;
+}

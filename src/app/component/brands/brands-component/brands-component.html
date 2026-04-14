@@ -1,0 +1,49 @@
+<div class="brands-container">
+
+    <div class="brands">
+        <h1>Brands</h1>
+        <button class="Add-btn" style="background-color: blue; color: white;font-size: 18px; border-radius: 7px;" routerLink="/brands/add">
+            Add Brand
+        </button>
+    </div>
+
+    <mat-form-field class="form-field" subscriptSizing="dynamic" style="width: 100%; margin-top: 0px;">
+        <mat-label>Filter</mat-label>
+    <input
+  matInput
+  #input
+  type="text"
+  autocomplete="off"
+  (keyup)="applyFilter($event)"
+  placeholder="Brand Name"
+  id="brand"
+  name="brandName"
+/>
+    </mat-form-field>
+    <div>
+        <table mat-table [dataSource]="dataSource" matSort>
+            <!-- Name Column -->
+            <ng-container matColumnDef="name">
+                <th mat-header-cell *matHeaderCellDef mat-sort-header>Name</th>
+                <td mat-cell *matCellDef="let row">{{ row.name }}</td>
+            </ng-container>
+
+            <!-- Actions Column -->
+            <ng-container matColumnDef="actions">
+                <th mat-header-cell *matHeaderCellDef>Actions</th>
+                <td mat-cell *matCellDef="let row">
+                    <button class="edit-btn" [routerLink]="['/brands/' + row.id]">Edit</button>
+                </td>
+            </ng-container>
+            
+            <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+            <tr class="mat-row" *matNoDataRow>
+                <td class="mat-cell" colspan="3">No data matching the filter "{{ input.value }}"</td>
+            </tr>
+        </table>
+        <mat-paginator [pageSizeOptions]="[5, 10, 25, 100]" aria-label="Select page">
+        </mat-paginator>
+
+    </div>
+</div>

@@ -1,0 +1,72 @@
+<div class="products-container">
+    <div class="products-header">
+        <h2 class="products-heading">Products</h2>
+        <button mat-raised-button class="Add-btn" routerLink="/products/add" style=" border-radius: 5px;
+    background-color: blue;
+    color: white;width: 130px;">Add Product</button>
+    </div>
+    <mat-form-field subscriptSizing="dynamic" style="width: 100%; margin-bottom: 10px;" autocomplete="off">
+        <mat-label>Filter</mat-label>
+        <input matInput (keyup)="applyFilter($event)" placeholder="Search products..." #input autocomplete="off" id="search-product" name="search-product">
+    </mat-form-field>
+    <table mat-table [dataSource]="dataSource" matSort>
+        <!-- Name -->
+
+        <ng-container matColumnDef="name">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>Name</th>
+            <td mat-cell *matCellDef="let row">{{row.name}}</td>
+        </ng-container>
+        <!-- details -->
+
+        <ng-container matColumnDef="details">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>Details</th>
+            <td mat-cell *matCellDef="let row">{{row.details}}</td>
+        </ng-container>
+        <!-- brandId -->
+
+        <ng-container matColumnDef="brandId">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>Brand ID</th>
+            <td mat-cell *matCellDef="let row">{{row.brandId}}</td>
+        </ng-container>
+        <!-- purchasePrice -->
+
+        <ng-container matColumnDef="purchasePrice">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>Purchase Price</th>
+            <td mat-cell *matCellDef="let row">{{row.purchasePrice}}</td>
+        </ng-container>
+        <!-- salePrice -->
+
+        <ng-container matColumnDef="salePrice">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>Sale Price</th>
+            <td mat-cell *matCellDef="let row">{{row.salePrice}}</td>
+        </ng-container>
+        <!-- availableQuantity -->
+
+        <ng-container matColumnDef="availableQuantity">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>Available Quantity</th>
+            <td mat-cell *matCellDef="let row">{{row.availableQuantity }}</td>
+        </ng-container>
+        <!-- actions -->
+
+        <ng-container matColumnDef="actions">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header>
+                Actions
+            </th>
+            <td mat-cell *matCellDef="let row">
+                <button mat-raised-button class="edit-btn"
+                    style="background-color: orange; color: black; font-size: 15px;"
+                    [routerLink]="['/products/', row.id]">
+                    Edit
+                </button>
+            </td>
+        </ng-container>
+        
+        <!-- header row -->
+        <ng-container>
+            <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+        </ng-container>
+    </table>
+    <mat-paginator [pageSizeOptions]="[5, 10, 20]" aria-label="Select page of users">
+    </mat-paginator>
+</div>

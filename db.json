@@ -1,0 +1,160 @@
+{
+  "brands": [
+    {
+      "name": "LG TV 42 Inch",
+      "id": "1"
+    },
+    {
+      "name": "Samsung Galaxy",
+      "id": "2"
+    },
+    {
+      "name": "Sony",
+      "id": "3"
+    },
+    {
+      "name": "Vivo v15",
+      "id": "4"
+    },
+    {
+      "name": "Infnix",
+      "id": "5"
+    },
+    {
+      "name": "Micromax",
+      "id": "6"
+    },
+    {
+      "name": "Apple",
+      "id": "7"
+    },
+    {
+      "name": "Oppo",
+      "id": "8ng ser"
+    },
+    {
+      "name": "Realme",
+      "id": "LL8dTMC"
+    },
+    {
+      "name": "Cars",
+      "id": "pGZ5fYW"
+    },
+    {
+      "name": "Vivo v15 pro",
+      "id": "Z77kw-a"
+    }
+  ],
+  "products": [
+    {
+      "name": "TV",
+      "details": "details",
+      "brandId": "1",
+      "purchasePrice": 30000,
+      "salePrice": 35000,
+      "availableQuantity": 31,
+      "id": "1"
+    },
+    {
+      "name": "LG TV 42inch",
+      "details": "TV store",
+      "brandId": "2",
+      "purchasePrice": 45000,
+      "salePrice": 30000,
+      "availableQuantity": 19,
+      "id": "2"
+    },
+    {
+      "name": "Sony",
+      "details": "Tv 32 inch",
+      "brandId": "3",
+      "purchasePrice": 29999,
+      "salePrice": 45000,
+      "availableQuantity": 10,
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Oppo reno 3",
+      "details": "mobile phone",
+      "brandId": "4",
+      "purchasePrice": 23000,
+      "salePrice": 17000,
+      "availableQuantity": 17
+    },
+    {
+      "name": "Realme",
+      "details": "Mobile Phone",
+      "brandId": "3",
+      "purchasePrice": 20000,
+      "salePrice": 15000,
+      "availableQuantity": 10,
+      "id": "KIWSAKJ"
+    },
+    {
+      "name": "One Plus",
+      "details": "mobile phone",
+      "brandId": "8ng ser",
+      "purchasePrice": 17000,
+      "salePrice": 13000,
+      "availableQuantity": 50,
+      "id": "vA8wMRh"
+    },
+    {
+      "name": "BMW",
+      "details": "cars",
+      "brandId": "pGZ5fYW",
+      "purchasePrice": 430000,
+      "salePrice": 650000,
+      "availableQuantity": 62,
+      "id": "JH4remW"
+    }
+  ],
+  "orders": [
+    {
+      "orderNo": "Order no 5",
+      "productId": "JH4remW",
+      "quantity": "10",
+      "salePrice": 650000,
+      "discount": "550000",
+      "totalAmount": 5950000,
+      "id": "19s8NGe"
+    },
+    {
+      "orderNo": "order no 2",
+      "productId": "JH4remW",
+      "quantity": "5",
+      "salePrice": 650000,
+      "discount": "834675",
+      "totalAmount": 2415325,
+      "id": "c97oNlt"
+    },
+    {
+      "orderNo": "order no 2",
+      "productId": "1",
+      "quantity": "1",
+      "salePrice": 35000,
+      "discount": "10000",
+      "totalAmount": 25000,
+      "id": "9UOLivV"
+    },
+    {
+      "orderNo": "order no 10",
+      "productId": "JH4remW",
+      "quantity": "2",
+      "salePrice": 650000,
+      "discount": "230000",
+      "totalAmount": 1070000,
+      "id": "LvZL6M3"
+    },
+    {
+      "orderNo": "orderno4",
+      "productId": "JH4remW",
+      "quantity": "1",
+      "salePrice": 650000,
+      "discount": "500000",
+      "totalAmount": 150000,
+      "id": "HgL3i4a"
+    }
+  ]
+}

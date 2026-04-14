@@ -1,0 +1,21 @@
+<div class="Add-btn-containor">
+    <form action="">
+        <mat-label style="font-weight: bold; font-size: 15px;">Brand Name </mat-label>
+        <mat-form-field appearance="outline" style="width: 100%; margin-top: 5px; margin-bottom: 15px;">
+            <input type="text" matInput name="brandName" [(ngModel)]="name" #brandInput autocomplete="off" (keydown.enter)="brandId ? updateBrand() : addBrand()"/>
+        </mat-form-field>
+        <div class="Add-btn-box">
+
+            @if(brandId) {
+                <button type="button" mat-raised-button color="primary"
+                style="background-color: rgb(0, 0, 255); color: white; border-radius: 4px;width: 100px;"
+                (click)="updateBrand()" >Update</button>
+            }@else {
+                <button type="button" mat-raised-button color="primary"
+                style="background-color: rgb(0, 0, 255); color: white; border-radius: 4px;width: 100px;"
+                (click)="addBrand()">Add</button>
+            }
+
+        </div>
+    </form>
+</div>

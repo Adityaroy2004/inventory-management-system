@@ -1,0 +1,48 @@
+.product-form-container {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  width: 99%;
+  /* border: 2px solid blue; */
+  margin-left: 35px;
+}
+
+.product-content-containor{
+  display: flex;
+  flex-wrap: wrap;
+  /* border: 2px solid red; */
+  /* height: 500px; */
+}
+
+form {
+
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  /* height: 500px; */
+  background-color: #ffffff;
+  border: 1px solid #d3d3d3;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  width: 100%;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+
+.Add-btn-box {
+  display: flex;
+  justify-content: center;
+}
