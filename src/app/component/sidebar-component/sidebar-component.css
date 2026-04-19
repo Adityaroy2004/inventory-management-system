@@ -9,5 +9,5 @@ mat-selection-list {
   flex-direction: column;
   padding: 0;
   margin-top:15px;
-  border: 2px solid blue;
+  /* border: 2px solid blue; */
 }
